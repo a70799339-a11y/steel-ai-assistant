@@ -137,7 +137,7 @@ if __name__ == "__main__":
     model = cast(str, args.model)
     stream = cast(bool, args.stream)
 
-    print(f"prompt: {prompt}")
+    # print(f"prompt: {prompt}")
     print(f"temperature: {temperature}")
     print(f"top-p: {top_p}")
     print(f"max_tokens: {max_tokens}")
